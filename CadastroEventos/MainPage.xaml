@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CadastroEventos.MainPage"
+             BackgroundColor="#1E3A8A">
+
+    <VerticalStackLayout Padding="30" Spacing="10">
+
+        <Entry x:Name="txtNome" Placeholder="Nome do Evento" TextColor="Black"/>
+
+        <DatePicker Date="{Binding DataInicio}" />
+
+        <DatePicker Date="{Binding DataFim}" />
+
+        <Entry x:Name="txtParticipantes" Placeholder="Participantes" TextColor="Black"/>
+
+        <Entry x:Name="txtLocal" Placeholder="Local" TextColor="Black"/>
+
+        <Entry x:Name="txtCusto" Placeholder="Custo" Keyboard="Numeric" TextColor="Black"/>
+
+        <Button Text="Testar" Clicked="Btn_Clicked"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
